@@ -1,0 +1,39 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.*
+
+# IDE / Editor configuration
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary/Cache files
+.adk/
+.google-agents-cli/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+*.log
+*.log.*
+deployment_metadata.json
+
+# Local artifacts
+/artifacts/
+/scratch/
+/tmp/
+~$*
+
+# OS specific files
+.DS_Store
+Thumbs.db
